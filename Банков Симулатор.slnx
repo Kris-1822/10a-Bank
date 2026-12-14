@@ -199,7 +199,6 @@ class Program
         }
     }
 
-    // Превод между две сметки
     static void Transfer()
     {
         Console.Write("От сметка: ");
@@ -256,7 +255,6 @@ class Program
         }
     }
 
-    // Извлечение на сметка
     static void Statement()
     {
         Console.Write("Номер на сметка: ");
@@ -290,7 +288,6 @@ class Program
             + balances[number].ToString("F2") + " евро");
     }
 
-    // Общо пари във всички сметки
     static void TotalMoney()
     {
         decimal total = 0;
@@ -304,7 +301,6 @@ class Program
             + total.ToString("F2") + " евро");
     }
 
-    // Сметка с най-много операции
     static void MostOperations()
     {
         if (owners.Count == 0)
